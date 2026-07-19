@@ -4,14 +4,14 @@ title: Home
 permalink: /
 ---
 
-<section class="intro-grid">
+<section class="section-block">
 <div>
 <p class="eyebrow">Research at the chemistry–medicine interface</p>
 <h2>Developing chemistry to accelerate discovery</h2>
 <p>The Xin Liu Lab works at the interface of <strong>synthetic organic chemistry</strong>, <strong>natural product synthesis</strong>, and <strong>medicinal chemistry</strong>. We develop new catalytic reactions, pursue the total synthesis of structurally complex bioactive natural products, and explore biologically active small molecules with the long-term goal of accelerating drug discovery.</p>
 <p><a class="text-link" href="{{ '/research/' | relative_url }}">Learn more about our research →</a></p>
 </div>
-<img class="feature-image home-research-overview" src="{{ '/assets/images/research-overview.png' | relative_url }}" alt="Overview of the Xin Liu Lab research program">
+<img class="feature-image home-research-overview" style="display:block; width:min(100%, 1100px); max-width:1100px; margin:2rem auto 0;" src="{{ '/assets/images/research-overview.png' | relative_url }}" alt="Overview of the Xin Liu Lab research program">
 </section>
 
 <section class="section-block">

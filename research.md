@@ -4,12 +4,13 @@ title: Research
 permalink: /research/
 ---
 
-<section class="intro-grid compact">
-<div>
+<section class="section-block">
 <h2>Research Overview</h2>
 <p>Our research lies at the interface of synthetic organic chemistry, natural product synthesis, and medicinal chemistry. We aim to develop innovative chemical strategies that make complex molecules more accessible and create new opportunities for drug discovery.</p>
+
+<div style="text-align: center; margin-top: 2rem;">
+  <img src="{{ '/assets/images/research-overview.png' | relative_url }}" alt="Research overview spanning reaction design, molecular engineering, and functional exploration" style="width: 100%; max-width: 1100px; height: auto;">
 </div>
-<img class="feature-image" src="{{ '/assets/images/research-overview.png' | relative_url }}" alt="Research overview spanning reaction design, molecular engineering, and functional exploration">
 </section>
 
 <div class="research-stack">
