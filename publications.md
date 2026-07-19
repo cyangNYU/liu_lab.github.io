@@ -15,7 +15,7 @@ permalink: /publications/
 
 2. **Ye, Z.-H.; Ao, Q.-Q.; Liu, X.\*; Lin, X.; Hao, T.-Y.; Li, C.-C.\*** Total Synthesis of (±)- and (–)-Euphohyrisnoid A. *J. Am. Chem. Soc.* **2026**, *148*, 5940. [Article](https://pubs.acs.org/doi/10.1021/jacs.6c00187)
 
-<div class="publication-figure"><img src="{{ '/assets/images/publications/publication-29.gif' | relative_url }}" alt="Publication 29 graphical abstract or figure from the lab presentation"></div>
+<div class="publication-figure"><img src="{{ '/assets/images/publications/publication-29.png' | relative_url }}" alt="Publication 29 graphical abstract or figure from the lab presentation"></div>
 
 
 ## 2025
