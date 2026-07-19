@@ -3,39 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }} - Yang Chao Lab</title>
+    <meta name="description" content="{{ site.description }}">
+    <title>{{ page.title }} | {{ site.title }}</title>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-    <style>
-        .logo h1 { display: block !important; visibility: visible !important; }
-    </style>
 </head>
 <body>
     <header>
-        <nav class="navbar">
-            <div class="container">
-                <div class="logo">
-                    <h1><a href="{{ '/' | relative_url }}">Yang Chao Lab</a></h1>
-                </div>
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="container nav-inner">
+                <div class="logo"><a href="{{ '/' | relative_url }}">Xin Liu Lab</a></div>
                 <ul class="nav-menu">
                     <li><a href="{{ '/' | relative_url }}">Home</a></li>
                     <li><a href="{{ '/research/' | relative_url }}">Research</a></li>
                     <li><a href="{{ '/team/' | relative_url }}">Team</a></li>
                     <li><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
+                    <li><a href="{{ '/gallery/' | relative_url }}">Gallery</a></li>
                     <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
                 </ul>
             </div>
         </nav>
     </header>
 
-    <main class="container">
+    <main class="container page-content">
+        <div class="page-heading">
+            <p class="eyebrow">Xin Liu Research Group</p>
+            <h1>{{ page.title }}</h1>
+        </div>
         {{ content }}
     </main>
 
     <footer>
-        <div class="container">
-            <p>&copy; 2026 Yang Chao Lab. All rights reserved.</p>
-            <p>{{ site.title }} &mdash; {{ site.description }}</p>
+        <div class="container footer-grid">
+            <div>
+                <strong>Xin Liu Lab</strong>
+                <p>Faculty of Pharmaceutical Sciences<br>Shenzhen University of Advanced Technology</p>
+            </div>
+            <div>
+                <p><a href="mailto:liuxin@suat-sz.edu.cn">liuxin@suat-sz.edu.cn</a><br>Room 7-060, Tianquan Building No.3</p>
+            </div>
         </div>
+        <div class="container footer-bottom">&copy; 2026 Xin Liu Lab. All rights reserved.</div>
     </footer>
 </body>
 </html>

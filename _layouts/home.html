@@ -3,46 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }} - Yang Chao Lab</title>
+    <meta name="description" content="{{ site.description }}">
+    <title>{{ site.title }}</title>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-    <style>
-        .logo h1 { display: block !important; visibility: visible !important; }
-    </style>
 </head>
 <body>
-    <header>
-        <nav class="navbar">
-            <div class="container">
-                <div class="logo">
-                    <h1><a href="{{ '/' | relative_url }}">Yang Chao Lab</a></h1>
-                </div>
+    <header class="home-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="container nav-inner">
+                <div class="logo"><a href="{{ '/' | relative_url }}">Xin Liu Lab</a></div>
                 <ul class="nav-menu">
                     <li><a href="{{ '/' | relative_url }}">Home</a></li>
                     <li><a href="{{ '/research/' | relative_url }}">Research</a></li>
                     <li><a href="{{ '/team/' | relative_url }}">Team</a></li>
                     <li><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
+                    <li><a href="{{ '/gallery/' | relative_url }}">Gallery</a></li>
                     <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
                 </ul>
             </div>
         </nav>
     </header>
 
-    <div class="hero">
-        <div class="container">
-            <h1 style="display: block; color: white; border: none;">Welcome to Yang Chao Lab</h1>
-            <p>Advancing research through excellence and innovation</p>
+    <section class="hero" style="background-image: linear-gradient(90deg, rgba(7,34,55,.88), rgba(7,34,55,.38)), url('{{ '/assets/images/lab-building-banner.jpeg' | relative_url }}');">
+        <div class="container hero-content">
+            <p class="hero-kicker">Faculty of Pharmaceutical Sciences · SUAT</p>
+            <h1>Xin Liu Lab</h1>
+            <p class="hero-lead">Innovative chemical strategies for complex molecule synthesis and drug discovery.</p>
+            <div class="hero-actions">
+                <a class="button button-primary" href="{{ '/research/' | relative_url }}">Explore Our Research</a>
+                <a class="button button-ghost" href="{{ '/team/' | relative_url }}">Meet the Team</a>
+            </div>
         </div>
-    </div>
+    </section>
 
-    <main class="container">
+    <main class="container home-content">
         {{ content }}
     </main>
 
     <footer>
-        <div class="container">
-            <p>&copy; 2026 Yang Chao Lab. All rights reserved.</p>
-            <p>{{ site.title }} &mdash; {{ site.description }}</p>
+        <div class="container footer-grid">
+            <div>
+                <strong>Xin Liu Lab</strong>
+                <p>Faculty of Pharmaceutical Sciences<br>Shenzhen University of Advanced Technology</p>
+            </div>
+            <div>
+                <p><a href="mailto:liuxin@suat-sz.edu.cn">liuxin@suat-sz.edu.cn</a><br>Room 7-060, Tianquan Building No.3</p>
+            </div>
         </div>
+        <div class="container footer-bottom">&copy; 2026 Xin Liu Lab. All rights reserved.</div>
     </footer>
 </body>
 </html>

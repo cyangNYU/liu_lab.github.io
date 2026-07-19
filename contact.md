@@ -4,41 +4,23 @@ title: Contact
 permalink: /contact/
 ---
 
-## Laboratory Address
+<div class="contact-grid">
+<section class="contact-card">
+<p class="eyebrow">Laboratory</p>
+<h2>Xin Liu Lab</h2>
+<p><strong>Faculty of Pharmaceutical Sciences</strong><br>Shenzhen University of Advanced Technology</p>
+<p>Room 7-060, Tianquan Building No.3<br>Shenzhen, Guangdong, China</p>
+<p><a class="button button-primary" href="mailto:liuxin@suat-sz.edu.cn">liuxin@suat-sz.edu.cn</a></p>
+</section>
 
-**Yang Chao Lab**  
+<section class="contact-card">
+<p class="eyebrow">Opportunities</p>
+<h2>Join or collaborate with us</h2>
+<p>We welcome inquiries from prospective students, postdoctoral researchers, research assistants, and collaborators whose interests align with synthetic methodology, natural product total synthesis, medicinal chemistry, or AI-assisted drug discovery.</p>
+<p>For research-position inquiries, please include a CV and a brief description of your research interests and experience.</p>
+</section>
+</div>
 
-Room 624, Tianshu Building No.2  
-Faculty of Pharmaceutical Sciences  
-Shenzhen University of Advanced Technology  
-No.1 Gongchang Road, Guangming District  
-Shenzhen, Guangdong 518107  
-China
-
----
-
-## Contact Details
-
-**Email**: yang.chao@suat-sz.edu.cn  
-
----
-
-## Collaboration & Inquiries
-
-We are always interested in collaborating with researchers working on related problems. Please feel free to reach out if you:
-
-- Are interested in joining our lab
-- Would like to discuss potential collaborations
-- Have questions about our research
-- Are interested in research opportunities
-
-For inquiries related to **prospective students**, please include:
-- Your CV/Resume
-- Statement of interest
-- Relevant coursework or experience
-
----
-
-## Links
-
-- [Faculty of Pharmaceutical Sciences](https://pharm.suat-sz.edu.cn/)
+<section class="section-block">
+<img class="wide-image" src="{{ '/assets/images/campus-aerial.jpeg' | relative_url }}" alt="Aerial view of the Shenzhen University of Advanced Technology campus">
+</section>

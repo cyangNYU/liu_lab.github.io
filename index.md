@@ -4,26 +4,44 @@ title: Home
 permalink: /
 ---
 
-## Welcome to Our Research Group
+<section class="intro-grid">
+<div>
+<p class="eyebrow">Research at the chemistry–medicine interface</p>
+<h2>Developing chemistry to accelerate discovery</h2>
+<p>The Xin Liu Lab works at the interface of <strong>synthetic organic chemistry</strong>, <strong>natural product synthesis</strong>, and <strong>medicinal chemistry</strong>. We develop new catalytic reactions, pursue the total synthesis of structurally complex bioactive natural products, and explore biologically active small molecules with the long-term goal of accelerating drug discovery.</p>
+<p><a class="text-link" href="{{ '/research/' | relative_url }}">Learn more about our research →</a></p>
+</div>
+<img class="feature-image home-research-overview" src="{{ '/assets/images/research-overview.png' | relative_url }}" alt="Overview of the Xin Liu Lab research program">
+</section>
 
-We are a dynamic research laboratory dedicated to advancing knowledge in computational chemistry, AI-driven drug discovery, and structure-based molecular design. Our research integrates computational chemistry, structure-based modeling, machine learning, and ultra-large-scale virtual screening to identify novel therapeutics and expand accessible chemical space for challenging biological targets
+<section class="section-block">
+<p class="eyebrow">Research focus</p>
+<h2>Three complementary directions</h2>
+<div class="card-grid three-col">
+<div class="info-card">
+<span class="card-number">01</span>
+<h3>Synthetic Methodology</h3>
+<p>Developing new catalytic reactions and enabling strategies for efficient molecular construction.</p>
+</div>
+<div class="info-card">
+<span class="card-number">02</span>
+<h3>Natural Product Total Synthesis</h3>
+<p>Designing concise routes to structurally complex, biologically active natural products.</p>
+</div>
+<div class="info-card">
+<span class="card-number">03</span>
+<h3>AI-Assisted Drug Discovery</h3>
+<p>Connecting synthetic chemistry and medicinal chemistry with computational tools for small-molecule discovery.</p>
+</div>
+</div>
+</section>
 
-We aim to bridge fundamental computational methodology development with practical applications in medicinal chemistry and translational drug discovery.
-
-### Research Focus
-
-- **AI-Assisted Drug Discovery**: Developing machine learning models and generative AI methods to efficiently explore target-specific chemical space and prioritize promising drug candidates.
-- **Structure-Based Virtual Screening & Molecular Design**: Integrating docking, scoring, and combinatorial screening methods for ultra-large chemical libraries to enable rapid identification of novel bioactive compounds
-- **Computational Chemistry & Molecular Modeling**: Applying molecular dynamics simulations, free energy prediction, and protein–ligand interaction analysis to understand molecular recognition and guide rational drug design.
-
-### News & Announcements
-
-- **May 2026**: Lab website launched
-- Recruiting motivated students and postdoctoral researchers interested in computational chemistry and AI-driven drug discovery
-- Ongoing projects in virtual screening, generative modeling, and structure-based ligand discovery
-
----
-
-**Contact**: yang.chao@suat-sz.edu.cn
-
-**Location**: Faculty of Pharmaceutical Sciences, Shenzhen University of Advanced Technology (SUAT) 
+<section class="section-block split-banner">
+<img src="{{ '/assets/images/campus-aerial.jpeg' | relative_url }}" alt="Shenzhen University of Advanced Technology campus">
+<div>
+<p class="eyebrow">Join us</p>
+<h2>We welcome motivated researchers and students.</h2>
+<p>Our group is building a collaborative environment for researchers interested in synthetic organic chemistry, total synthesis, medicinal chemistry, and interdisciplinary drug discovery.</p>
+<a class="button button-primary" href="{{ '/contact/' | relative_url }}">Contact the Lab</a>
+</div>
+</section>
