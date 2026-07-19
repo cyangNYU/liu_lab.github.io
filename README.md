@@ -23,7 +23,7 @@ A professional academic research lab website built with Jekyll and GitHub Pages.
 
 2. Clone this repository:
    ```bash
-   git clone https://github.com/cyangNYU/yang_lab.github.io.git
+   git clone https://github.com/cyangNYU/liu_lab.github.io.git
    cd yang_lab.github.io
    ```
 
@@ -62,7 +62,7 @@ Edit the following files to customize your site:
 
 Your site will be automatically deployed to GitHub Pages when you push to the `main` branch:
 
-- Site URL: `https://cyangNYU.github.io/yang_lab.github.io`
+- Site URL: `https://cyangNYU.github.io/liu_lab.github.io`
 
 ## File Structure
 
