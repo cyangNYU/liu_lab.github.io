@@ -58,10 +58,10 @@ permalink: /team/
 
 ## Graduate Students
 <div class="member-grid">
+<div class="member-card member-profile"><img src="{{ '/assets/images/team/zhang-fei.png' | relative_url }}" alt="Mr. Zhang Fei" class="member-photo"><div><h3>Mr. Zhang Fei</h3><p><strong>Position:</strong> PhD Student</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:921858908@qq.com">921858908@qq.com</a></p></div></div>
 <div class="member-card member-profile"><img src="{{ '/assets/images/team/yuehao-huang.png' | relative_url }}" alt="Mr. Yuehao Huang" class="member-photo"><div><h3>Mr. Yuehao Huang</h3><p><strong>Position:</strong> PhD Student</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:huangyuehao@stu2025.jnu.edu.cn">huangyuehao@stu2025.jnu.edu.cn</a></p></div></div>
 <div class="member-card member-profile"><img src="{{ '/assets/images/team/yanchun-zhang.jpg' | relative_url }}" alt="Mr. Yanchun Zhang" class="member-photo"><div><h3>Mr. Yanchun Zhang</h3><p><strong>Position:</strong> Master's Student</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:suat25060497@stu.suat-sz.edu.cn">suat25060497@stu.suat-sz.edu.cn</a></p></div></div>
 <div class="member-card member-profile"><img src="{{ '/assets/images/team/zhifei-chen.jpg' | relative_url }}" alt="Mr. Zhifei Chen" class="member-photo"><div><h3>Mr. Zhifei Chen</h3><p><strong>Position:</strong> Master's Student</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:20011025czf@stu2025.jnu.edu.cn">20011025czf@stu2025.jnu.edu.cn</a></p></div></div>
-<div class="member-card member-profile"><img src="{{ '/assets/images/team/zhang-fei.png' | relative_url }}" alt="Mr. Zhang Fei" class="member-photo"><div><h3>Mr. Zhang Fei</h3><p><strong>Position:</strong> PhD Student</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:921858908@qq.com">921858908@qq.com</a></p></div></div>
 </div>
 
 ## Undergraduate Students
