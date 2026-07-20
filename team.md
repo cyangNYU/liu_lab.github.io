@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 title: Team
 permalink: /team/
 ---
@@ -28,30 +28,44 @@ permalink: /team/
   </div>
 </div>
 
-## Postdoctoral Researchers
-
+## Research Assistant Professor
 <div class="member-grid">
-<div class="member-card">
-<h3>Dr. Nan Hu</h3>
-<p><strong>Research Area:</strong> Natural product total synthesis</p>
-<p><a href="mailto:hunan@suat-sz.edu.cn">hunan@suat-sz.edu.cn</a></p>
+<div class="member-card member-profile">
+<img src="{{ '/assets/images/team/yuanqiong-huang.jpg' | relative_url }}" alt="Dr. Yuanqiong Huang" class="member-photo">
+<div><h3>Dr. Yuanqiong Huang</h3><p><strong>Position:</strong> Research Assistant Professor</p><p><strong>Research Area:</strong> Electrochemical Rh-catalyzed enantioselective C–H functionalization</p><p><a href="mailto:huangyuanqiong@suat-sz.edu.cn">huangyuanqiong@suat-sz.edu.cn</a></p></div>
+</div>
+</div>
+
+## Postdoctoral Researchers
+<div class="member-grid">
+<div class="member-card member-profile">
+<img src="{{ '/assets/images/team/nan-hu.jpg' | relative_url }}" alt="Dr. Nan Hu" class="member-photo">
+<div><h3>Dr. Nan Hu</h3><p><strong>Position:</strong> Postdoctor</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:hunan@suat-sz.edu.cn">hunan@suat-sz.edu.cn</a></p></div>
+</div>
+<div class="member-card member-profile">
+<img src="{{ '/assets/images/team/xing-lin.jpg' | relative_url }}" alt="Dr. Xing Lin" class="member-photo">
+<div><h3>Dr. Xing Lin</h3><p><strong>Position:</strong> Postdoctor</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:linx@sustech.edu.cn">linx@sustech.edu.cn</a></p></div>
 </div>
 </div>
 
 ## Research Assistants
-
 <div class="member-grid">
-<div class="member-card">
-<h3>Mr. Zhengyang Liu</h3>
-<p><strong>Research Area:</strong> Natural product total synthesis</p>
-<p><a href="mailto:liuzhengyang@suat-sz.edu.cn">liuzhengyang@suat-sz.edu.cn</a></p>
+<div class="member-card member-profile">
+<img src="{{ '/assets/images/team/zhengyang-liu.jpg' | relative_url }}" alt="Mr. Zhengyang Liu" class="member-photo">
+<div><h3>Mr. Zhengyang Liu</h3><p><strong>Position:</strong> Research Assistant</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:liuzhengyang@suat-sz.edu.cn">liuzhengyang@suat-sz.edu.cn</a></p></div>
 </div>
 </div>
 
 ## Graduate Students
-
-<p class="empty-state">New team member profiles will be added here.</p>
+<div class="member-grid">
+<div class="member-card member-profile"><img src="{{ '/assets/images/team/yuehao-huang.png' | relative_url }}" alt="Mr. Yuehao Huang" class="member-photo"><div><h3>Mr. Yuehao Huang</h3><p><strong>Position:</strong> PhD Student</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:huangyuehao@stu2025.jnu.edu.cn">huangyuehao@stu2025.jnu.edu.cn</a></p></div></div>
+<div class="member-card member-profile"><img src="{{ '/assets/images/team/yanchun-zhang.jpg' | relative_url }}" alt="Mr. Yanchun Zhang" class="member-photo"><div><h3>Mr. Yanchun Zhang</h3><p><strong>Position:</strong> Master's Student</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:suat25060497@stu.suat-sz.edu.cn">suat25060497@stu.suat-sz.edu.cn</a></p></div></div>
+<div class="member-card member-profile"><img src="{{ '/assets/images/team/zhifei-chen.jpg' | relative_url }}" alt="Mr. Zhifei Chen" class="member-photo"><div><h3>Mr. Zhifei Chen</h3><p><strong>Position:</strong> Master's Student</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:20011025czf@stu2025.jnu.edu.cn">20011025czf@stu2025.jnu.edu.cn</a></p></div></div>
+<div class="member-card member-profile"><img src="{{ '/assets/images/team/zhang-fei.png' | relative_url }}" alt="Mr. Zhang Fei" class="member-photo"><div><h3>Mr. Zhang Fei</h3><p><strong>Position:</strong> PhD Student</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:921858908@qq.com">921858908@qq.com</a></p></div></div>
+</div>
 
 ## Undergraduate Students
-
-<p class="empty-state">New team member profiles will be added here.</p>
+<div class="member-grid">
+<div class="member-card member-profile"><img src="{{ '/assets/images/team/zihao-zhao.jpg' | relative_url }}" alt="Mr. Zihao Zhao" class="member-photo"><div><h3>Mr. Zihao Zhao</h3><p><strong>Position:</strong> Undergraduate</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:SUAT24000177@stu.suat-sz.edu.cn">SUAT24000177@stu.suat-sz.edu.cn</a></p></div></div>
+<div class="member-card member-profile"><img src="{{ '/assets/images/team/zihan-zhang.jpg' | relative_url }}" alt="Mr. Zihan Zhang" class="member-photo"><div><h3>Mr. Zihan Zhang</h3><p><strong>Position:</strong> Undergraduate</p><p><strong>Research Area:</strong> Natural product total synthesis</p><p><a href="mailto:SUAT24000196@stu.suat-sz.edu.cn">SUAT24000196@stu.suat-sz.edu.cn</a></p></div></div>
+</div>
