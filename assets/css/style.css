@@ -156,7 +156,7 @@ footer a { color: #8fd4d4; }
 /* Publication graphical abstracts / caption images */
 .publication-figure {
   margin: 0.8rem auto 2.2rem;
-  width: min(100%, 560px);
+  width: min(100%, 840px);
   text-align: center;
 }
 
@@ -164,7 +164,7 @@ footer a { color: #8fd4d4; }
   display: block;
   width: 100%;
   height: auto;
-  max-height: 320px;
+  max-height: 480px;
   object-fit: contain;
   margin: 0 auto;
   border: 1px solid var(--line);
